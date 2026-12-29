@@ -1,0 +1,25 @@
+
+{
+  "name": "webautomation_2",
+  "version": "1.0.0",
+  "description": "Login Automation Testing menggunakan Selenium WebDriver, Mocha, dan Chai",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/*.test.js --timeout 30000"
+  },
+  "keywords": [
+    "selenium",
+    "automation-testing",
+    "mocha",
+    "chai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.55.0"
+  }
+}
